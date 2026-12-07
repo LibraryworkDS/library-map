@@ -722,11 +722,7 @@ const badge = document.querySelector("#wm-badge-first");
   
   </div>
 
-<div id="library-map-multi">
 
-    <!-- EVERYTHING from your existing code -->
-    <!-- starting from the opening div -->
-    <!-- through to the final closing div -->
 
 </div>
 
