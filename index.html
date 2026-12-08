@@ -725,6 +725,12 @@ education: {
           document.querySelector("#wm-title-first").textContent = d.title;
           document.querySelector("#wm-desc-first").textContent = d.desc;
 
+            zone.addEventListener("click", () => {
+  if (!d) return;
+  document.querySelector("#wm-title-first").textContent = d.title;
+  document.querySelector("#wm-desc-first").textContent = d.desc;
+});
+
 //const badge = document.querySelector("#wm-badge-first");
 
           badge.textContent = d.badge;
